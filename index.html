@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Custom Apparel Manufacturer | OEM/ODM Clothing Factory</title>
+    <meta name="description" content="Professional garment factory in China. BSCI & OEKO-TEX certified. Specializing in men's wear, sportswear, and private label services. Low MOQ, fast delivery.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* --- 1. 全局样式重置 --- */
+        :root {
+            --primary-color: #2C3E50; /* 深蓝：稳重专业 */
+            --accent-color: #E67E22;  /* 橙色：引导行动 */
+            --light-gray: #f9f9f9;
+            --text-color: #333;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent-color);
+            color: #fff;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: 0.3s;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover { background: #d35400; }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #fff;
+            margin-left: 10px;
+        }
+        .btn-outline:hover { background: #fff; color: var(--primary-color); }
+
+        /* --- 2. 导航栏 Header --- */
+        header {
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { font-weight: 600; font-size: 14px; text-transform: uppercase; }
+        .nav-links a:hover { color: var(--accent-color); }
+
+        /* 移动端菜单隐藏 */
+        @media(max-width: 768px) {
+            .nav-links { display: none; } 
+        }
+
+        /* --- 3. Hero Section (首屏) --- */
+        .hero {
+            /* 使用 unsplash 的服装工厂图片作为背景 */
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.7)), url('https://images.unsplash.com/photo-1556905055-8f358a7a47b2?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 90vh; /* 占据屏幕90%高度 */
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        /* --- 4. 核心优势 (Key Values) --- */
+        .features {
+            padding: 80px 0;
+            background: #fff;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .feature-item i {
+            font-size: 40px;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .feature-item h3 { margin-bottom: 10px; }
+
+        /* --- 5. 关于我们 & 证书 (About) --- */
+        .about {
+            padding: 80px 0;
+            background: var(--light-gray);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-img img {
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .cert-icons {
+            margin-top: 30px;
+            display: flex;
+            gap: 20px;
+        }
+        .cert-badge {
+            background: #fff;
+            padding: 10px 20px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-weight: 700;
+            color: #555;
+        }
+
+        /* --- 6. 产品展示 (Products) --- */
+        .products { padding: 80px 0; }
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-title h2 {
+            font-size: 36px;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        .section-title span {
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent-color);
+            margin: 0 auto;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            border: 1px solid #eee;
+            transition: 0.3s;
+        }
+        .product-card:hover { box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        
+        .product-img {
+            height: 300px;
+            background: #eee;
+            overflow: hidden;
+            position: relative;
+        }
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-info { padding: 20px; }
+        .product-info h3 { font-size: 18px; margin-bottom: 10px; }
+        .specs { font-size: 13px; color: #666; margin-bottom: 15px; }
+
+        /* --- 7. 定制流程 (Services) --- */
+        .process {
+            padding: 80px 0;
+            background: var(--primary-color);
+            color: #fff;
+            text-align: center;
+        }
+        .process-steps {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+        .step { position: relative; width: 200px; margin-bottom: 20px;}
+        .step-num {
+            font-size: 50px;
+            font-weight: 700;
+            opacity: 0.2;
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* --- 8. 询盘表单 (Contact) --- */
+        .contact { padding: 80px 0; }
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info div { margin-bottom: 20px; font-size: 16px; }
+        .contact-info i { width: 30px; color: var(--accent-color); }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, select, textarea {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+
+        /* --- 9. Footer --- */
+        footer {
+            background: #222;
+            color: #aaa;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* --- 10. WhatsApp Floating Button --- */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s;
+        }
+        .whatsapp-float:hover { background-color: #128C7E; transform: scale(1.1); }
+
+        /* Mobile Adjustments */
+        @media(max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .about-grid, .contact-container { grid-template-columns: 1fr; }
+            .process-steps { flex-direction: column; gap: 40px; }
+            .step { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">YOUR<span style="color:var(--accent-color)">BRAND</span></a>
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About Factory</a>
+                    <a href="#products">Products</a>
+                    <a href="#services">OEM/ODM</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Premium Custom Apparel Manufacturer</h1>
+            <p>One-stop OEM/ODM solutions for global brands. High-quality craftsmanship, sustainable fabrics, and on-time delivery.</p>
+            <div>
+                <a href="#products" class="btn">View Products</a>
+                <a href="#contact" class="btn btn-outline">Get a Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container features-grid">
+            <div class="feature-item">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Fast Lead Time</h3>
+                <p>Samples in 7 days, bulk production in 25-30 days.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-layer-group"></i>
+                <h3>Low MOQ</h3>
+                <p>Flexible quantities starting from 100pcs per design.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-check-circle"></i>
+                <h3>Quality Control</h3>
+                <p>100% inspection rate. AQL 2.5 standard compliant.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-leaf"></i>
+                <h3>Eco-Friendly</h3>
+                <p>Organic cotton & recycled polyester options available.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <div class="section-title" style="text-align: left;">
+                    <h2>Since 2005, We Build Brands.</h2>
+                    <span style="margin: 0; width: 40px;"></span>
+                </div>
+                <p>Located in [City, China], YOURBRAND is a professional garment manufacturer with over 5,000 sqm of production space. We specialize in T-shirts, Hoodies, Activewear, and Corporate Uniforms.</p>
+                <p style="margin-top:15px;">We help startups and established brands simplify their supply chain.</p>
+                
+                <div class="cert-icons">
+                    <div class="cert-badge">BSCI</div>
+                    <div class="cert-badge">OEKO-TEX</div>
+                    <div class="cert-badge">ISO 9001</div>
+                </div>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Garment Factory Production Line">
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Products</h2>
+                <span></span>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="T-Shirt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Cotton T-Shirt</h3>
+                        <p class="specs">100% Combed Cotton | 220 GSM | Screen Print</p>
+                        <a href="#contact" style="color:var(--accent-color); font-weight:700;">Inquire Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Hoodie">
+                    </div>
+                    <div class="product-info">
+                        <h3>Heavyweight Hoodie</h3>
+                        <p class="specs">Cotton/Poly Blend | 380 GSM | Embroidery</p>
+                        <a href="#contact" style="color:var(--accent-color); font-weight:700;">Inquire Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1518459031867-a89b944bffe4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Sportswear">
+                    </div>
+                    <div class="product-info">
+                        <h3>Performance Activewear</h3>
+                        <p class="specs">Nylon/Spandex | 4-Way Stretch | Sublimation</p>
+                        <a href="#contact" style="color:var(--accent-color); font-weight:700;">Inquire Now &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="process">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color:#fff;">How We Work</h2>
+                <span style="background:#fff;"></span>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <h4>Send Design</h4>
+                    <p>Send us your tech pack or sketches.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <h4>Sampling</h4>
+                    <p>We create a prototype in 7 days.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <h4>Production</h4>
+                    <p>Bulk manufacturing & QC.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">04</div>
+                    <h4>Shipping</h4>
+                    <p>Door-to-door delivery globally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <div class="section-title" style="text-align: left;">
+                    <h2>Get A Free Quote</h2>
+                    <span style="margin:0; width:40px;"></span>
+                </div>
+                <p style="margin-bottom:30px;">Tell us your requirements, and our team will reply within 12 hours.</p>
+                
+                <div><i class="fas fa-envelope"></i> sales@yourcompany.com</div>
+                <div><i class="fas fa-phone-alt"></i> +86 138 0000 0000</div>
+                <div><i class="fas fa-map-marker-alt"></i> No. 88, Industrial Park, Guangdong, China</div>
+            </div>
+
+            <div class="form-box">
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email (Company)" required>
+                    <select name="product_type">
+                        <option value="">Select Product Type</option>
+                        <option value="T-shirts">T-shirts</option>
+                        <option value="Hoodies">Hoodies/Sweatshirts</option>
+                        <option value="Sportswear">Sportswear</option>
+                        <option value="Others">Others</option>
+                    </select>
+                    <input type="number" name="quantity" placeholder="Estimated Quantity (e.g. 500)" required>
+                    <textarea name="message" rows="5" placeholder="Fabric requirements, printing details, size chart..."></textarea>
+                    <button type="submit" class="btn" style="width:100%;">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 YourCompany Garment Co., Ltd. All Rights Reserved.</p>
+            <p style="margin-top:10px; font-size:12px; opacity:0.6;">Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/8613800000000?text=I'm%20interested%20in%20your%20products" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
